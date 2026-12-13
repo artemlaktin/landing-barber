@@ -71,9 +71,16 @@ const structuredData = computed(() => ({
     address: {
       '@type': 'PostalAddress',
       streetAddress: l.address,
+      postalCode: l.postalCode,
       addressLocality: 'Szczecin',
       addressCountry: 'PL',
     },
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: l.lat,
+      longitude: l.lng,
+    },
+    hasMap: `https://maps.google.com/?cid=${l.googleMapsCid}`,
     telephone: l.googlePhone,
     openingHours: `${WORK_DAYS_SCHEMA[l.days]} ${l.open}-${l.close}`,
   })),
