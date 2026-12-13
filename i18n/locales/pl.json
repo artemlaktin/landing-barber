@@ -73,6 +73,7 @@
     "card": "GRIZZLY",
     "title": "Co 10. strzyżenie",
     "title_accent": "gratis",
+    "title_condition": "przy płatności gotówką",
     "subtitle": "Karta Grizzly w Twoim telefonie — w Apple Wallet lub Google Wallet. Bez aplikacji i bez papierowych kartoników. Działa we wszystkich trzech salonach.",
     "steps": {
       "1": "Dodaj kartę do telefonu — pierwsza pieczątka w prezencie",

@@ -12,6 +12,7 @@ const { t } = useI18n()
         <SectionHeading :label="t('loyalty.label')" :title="t('loyalty.card')" />
         <h2 class="loyalty__title title">
           {{ t('loyalty.title') }} <span>{{ t('loyalty.title_accent') }}</span>
+          <small class="loyalty__title-condition">{{ t('loyalty.title_condition') }}</small>
         </h2>
         <p class="loyalty__subtitle">{{ t('loyalty.subtitle') }}</p>
 
@@ -82,6 +83,15 @@ const { t } = useI18n()
       color: #C5A367;
       font-style: italic;
     }
+  }
+
+  &__title-condition {
+    display: block;
+    margin-top: 8px;
+    font-size: clamp(18px, 2.4vw, 26px);
+    font-weight: 500;
+    font-style: normal;
+    color: #ffffffB2;
   }
 
   &__subtitle {

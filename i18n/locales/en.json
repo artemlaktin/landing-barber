@@ -73,6 +73,7 @@
     "card": "GRIZZLY",
     "title": "Every 10th haircut",
     "title_accent": "is free",
+    "title_condition": "when paying in cash",
     "subtitle": "Your Grizzly card lives in your phone — in Apple Wallet or Google Wallet. No app, no paper cards. Works at all three shops.",
     "steps": {
       "1": "Add the card to your phone — your first stamp is on us",
