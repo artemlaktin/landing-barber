@@ -124,6 +124,7 @@
     "close": "Zamknij",
     "follow_work": "Śledź jego/jej pracę",
     "roles": {
+      "top": "TOP Barber",
       "senior": "Senior Barber",
       "barber": "Barber",
       "junior": "Junior Barber",

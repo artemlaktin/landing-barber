@@ -6,6 +6,7 @@ import {BOOKSY_LINKS} from "@helpers/contacts"
 const {t, locale} = useI18n()
 
 const ROLE_KEYS: Record<string, string> = {
+  'TOP Barber': 'top',
   'Senior Barber': 'senior',
   'Barber': 'barber',
   'Junior Barber': 'junior',
