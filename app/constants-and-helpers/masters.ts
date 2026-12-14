@@ -1,4 +1,4 @@
-export type MasterRole = 'Senior Barber' | 'Manager' | 'Barber' | 'Junior Barber'
+export type MasterRole = 'TOP Barber' | 'Senior Barber' | 'Manager' | 'Barber' | 'Junior Barber'
 
 export type LocalizedBio = Partial<Record<'pl' | 'en' | 'uk' | 'ru', string>>
 
@@ -16,7 +16,7 @@ export interface Master {
 
 export const masters: Master[] = [
   {
-    name: 'Anton Senior',
+    name: 'Anton',
     role: 'Senior Barber',
     bio: {
       pl: 'Barbering to dla mnie nie tylko zawód, ale pasja, której poświęciłem już ponad 8 lat. To doświadczenie i chęć stworzenia miejsca z wyjątkowym charakterem doprowadziły mnie do założenia GRIZZLY BARBER SHOP. W pracy cenię precyzję, porządek i dbałość o szczegóły, bo właśnie z nich składa się wysoka jakość i najwyższy poziom obsługi. Bliska jest mi muzyka rockowa, rzeczy z charakterem oraz estetyka prawdziwego męskiego wypoczynku. Nieustannie doskonalę swoje umiejętności, szukam nowych pomysłów i rozwijam GRIZZLY, zachowując jego wyjątkową atmosferę.',
@@ -28,7 +28,7 @@ export const masters: Master[] = [
     location: 'Mickiewicza',
   },
   {
-    name: 'Admin Kateryna',
+    name: 'Kateryna',
     role: 'Manager',
     bio: {
       pl: 'Od ponad dwóch lat jestem częścią zespołu Grizzly i dbam o to, aby każdy gość czuł się komfortowo od pierwszych minut. Lubię kontakt z ludźmi, cenię porządek, dbałość o szczegóły i pozytywną atmosferę. Stale się rozwijam, poznając sztukę tatuażu i doskonaląc swoje umiejętności zawodowe.',
@@ -40,8 +40,8 @@ export const masters: Master[] = [
     location: 'Piastów',
   },
   {
-    name: 'Staś Senior',
-    role: 'Senior Barber',
+    name: 'Staś',
+    role: 'TOP Barber',
     bio: {
       pl: 'Barber z ponad 10-letnim doświadczeniem. Przez lata pracy wypracowałem indywidualne podejście do każdego klienta i głębokie zrozumienie męskiego stylu. W swojej pracy cenię precyzję, jakość i dbałość o szczegóły, tworząc wizerunki, które podkreślają charakter. Nieustannie doskonalę swoje umiejętności, aby każdy gość wychodził pewny siebie i z chęcią powrotu.',
       en: "A barber with over 10 years of experience. Over the years I've developed an individual approach to every client and a deep understanding of men's style. In my work I value precision, quality and attention to detail, creating looks that highlight character. I constantly refine my skills so that every guest leaves with confidence and the wish to come back.",
@@ -51,19 +51,6 @@ export const masters: Master[] = [
     photo: '/img/masters/piastow/stas-senior.webp',
     location: 'Piastów',
     booksyUrl: 'https://booksy.com/pl-pl/115246_grizzly-barber-shop-piastow_barber-shop_18078_szczecin/staffer/335932',
-  },
-  {
-    name: 'Julia Senior',
-    role: 'Senior Barber',
-    bio: {
-      pl: 'Barber z 4-letnim doświadczeniem, od ponad 3 lat w zespole Grizzly. Specjalizuję się w nowoczesnych fryzurach, pracy z długimi włosami i trwałej ondulacji, tworząc wizerunek, który podkreśla indywidualność klienta. Od ponad roku szkolę przyszłych barberów, przekazując swoje doświadczenie i nieustannie doskonaląc własne umiejętności. W pracy cenię precyzję, komfortową atmosferę i indywidualne podejście do każdego gościa.',
-      en: "A barber with 4 years of experience and part of the Grizzly team for over 3 years. I specialise in modern cuts, working with long hair and perms, creating looks that highlight each client's individuality. For over a year I've been training future barbers, sharing my experience while constantly refining my own skills. In my work I value precision, a comfortable atmosphere and an individual approach to every guest.",
-      uk: 'Барбер із 4-річним досвідом і вже понад 3 роки частина команди Grizzly. Спеціалізуюся на сучасних стрижках, роботі з довгим волоссям і біозавивці, створюючи образ, який підкреслює індивідуальність клієнта. Понад рік навчаю майбутніх барберів, передаючи свій досвід і постійно вдосконалюючи власні навички. У роботі ціную точність, комфортну атмосферу та індивідуальний підхід до кожного гостя.',
-      ru: 'Барбер с 4-летним опытом и уже более 3 лет часть команды Grizzly. Специализируюсь на современных стрижках, работе с длинными волосами и биозавивке, создавая образ, который подчеркивает индивидуальность клиента. Более года обучаю будущих барберов, передавая свой опыт и постоянно совершенствуя собственные навыки. В работе ценю точность, комфортную атмосферу и индивидуальный подход к каждому гостю.',
-    },
-    photo: '/img/masters/piastow/julia-senior.webp',
-    location: 'Piastów',
-    booksyUrl: 'https://booksy.com/pl-pl/115246_grizzly-barber-shop-piastow_barber-shop_18078_szczecin/staffer/712554',
   },
   {
     name: 'Julia Blond',
@@ -157,33 +144,7 @@ export const masters: Master[] = [
     booksyUrl: 'https://booksy.com/pl-pl/220732_grizzly-barber-shop-niebuszewo_barber-shop_18078_szczecin/staffer/764913',
   },
   {
-    name: 'Dima Junior',
-    role: 'Junior Barber',
-    bio: {
-      pl: 'W zawodzie barbera od kwietnia 2026 roku. Cenię możliwość obserwowania efektów swojej pracy i tworzenia stylu, z którym klient wychodzi pewny siebie. Nieustannie rozwijam swoje umiejętności, dbając o jakość, detale i komfort każdego gościa.',
-      en: 'A barber since April 2026. I value being able to see the results of my work and to create a style that lets the client walk out feeling confident. I keep developing my skills, focusing on quality, detail and the comfort of every guest.',
-      uk: 'У професії барбера з квітня 2026 року. Ціную можливість бачити результат своєї роботи та створювати стиль, з яким клієнт іде впевненим у собі. Постійно розвиваю свої навички, приділяючи увагу якості, деталям і комфорту кожного гостя.',
-      ru: 'С апреля 2026 года в профессии барбера. Ценю возможность видеть результат своей работы и создавать стиль, с которым клиент уходит уверенным в себе. Постоянно развиваю свои навыки, уделяя внимание качеству, деталям и комфорту каждого гостя.',
-    },
-    photo: '/img/masters/mickiewicza/dima-junior.webp',
-    location: 'Mickiewicza',
-    booksyUrl: 'https://booksy.com/pl-pl/263864_grizzly-barber-shop-mickiewicza_barber-shop_18078_szczecin/staffer/809595',
-  },
-  {
-    name: 'Ira Junior',
-    role: 'Junior Barber',
-    bio: {
-      pl: 'Kocham swój zawód i nieustannie doskonalę umiejętności, poznając nowe techniki. Ważne jest dla mnie, aby każdy klient wychodził nie tylko z dobrą fryzurą, ale i z pewnością siebie. Najlepszym potwierdzeniem mojej pracy jest zadowolony uśmiech i chęć powrotu.',
-      en: 'I love my profession and constantly refine my skills, learning new techniques. It matters to me that every client leaves not only with a quality haircut but also with confidence. The best proof of my work is a happy smile and the wish to come back again.',
-      uk: 'Люблю свою професію і постійно вдосконалюю навички, опановуючи нові техніки. Для мене важливо, щоб кожен клієнт ішов не лише з якісною стрижкою, а й із упевненістю в собі. Найкраще підтвердження моєї роботи — задоволена усмішка й бажання повернутися знову.',
-      ru: 'Люблю свою профессию и постоянно совершенствую навыки, осваивая новые техники. Для меня важно, чтобы каждый клиент уходил не только с качественной стрижкой, но и с уверенностью в себе. Лучшее подтверждение моей работы — довольная улыбка и желание вернуться снова.',
-    },
-    photo: '/img/masters/mickiewicza/ira-junior.webp',
-    location: 'Mickiewicza',
-    booksyUrl: 'https://booksy.com/pl-pl/263864_grizzly-barber-shop-mickiewicza_barber-shop_18078_szczecin/staffer/639703',
-  },
-  {
-    name: 'Olka Junior',
+    name: 'Olka',
     role: 'Junior Barber',
     bio: {
       pl: 'Barber, który nieustannie się rozwija i doskonali swoje umiejętności. W pracy cenię uważność, indywidualne podejście i możliwość podkreślenia stylu każdego klienta. Lubię poznawać nowe techniki i przywiązuję dużą wagę do szczegółów, aby każda fryzura spełniała oczekiwania. Ważne jest dla mnie, aby każdy gość czuł się komfortowo i chętnie wracał.',
@@ -194,5 +155,44 @@ export const masters: Master[] = [
     photo: '/img/masters/piastow/olka-junior.webp',
     location: 'Piastów',
     booksyUrl: 'https://booksy.com/pl-pl/115246_grizzly-barber-shop-piastow_barber-shop_18078_szczecin/staffer/816979',
+  },
+  {
+    name: 'Anny',
+    role: 'Barber',
+    bio: {
+      pl: 'Jestem barberką, która z pasją rozwija swoje umiejętności i dba o każdy detal. Stawiam na dokładność, indywidualne podejście i zadowolenie klienta.',
+      en: "I'm a barber who passionately develops her skills and pays attention to every detail. I focus on precision, an individual approach and client satisfaction.",
+      uk: 'Я барберка, яка з пристрастю розвиває свої навички й дбає про кожну деталь. Роблю ставку на точність, індивідуальний підхід і задоволення клієнта.',
+      ru: 'Я барбер, которая с увлечением развивает свои навыки и заботится о каждой детали. Делаю ставку на точность, индивидуальный подход и довольного клиента.',
+    },
+    photo: '/img/masters/niebuszewo/anny.webp',
+    location: 'Niebuszewo',
+    booksyUrl: 'https://booksy.com/pl-pl/220732_grizzly-barber-shop-niebuszewo_barber-shop_18078_szczecin/staffer/858131',
+  },
+  {
+    name: 'Eugeniusz',
+    role: 'Barber',
+    bio: {
+      pl: 'Długie, średnie czy krótkie? Lubię każde, bo każda długość to inna zabawa formą. Przy dłuższych włosach dbam o ruch i lekkość, przy średnich o kształt, który łatwo ułożyć, a przy krótkich o czyste przejścia i precyzję. Nie mam jednego szablonu. Szukam fryzury, która pasuje do Ciebie i dobrze wygląda nie tylko przy wyjściu z salonu, ale też na co dzień.',
+      en: "Long, medium or short? I like them all, because every length is a different way to play with shape. With longer hair I focus on movement and lightness, with medium hair on a shape that's easy to style, and with short hair on clean fades and precision. I don't have a single template. I look for a cut that suits you and looks good not just when you leave the shop, but every day.",
+      uk: 'Довге, середнє чи коротке? Люблю будь-яке, бо кожна довжина — це інша гра з формою. На довшому волоссі дбаю про рух і легкість, на середньому — про форму, яку легко укласти, а на короткому — про чисті переходи й точність. У мене немає одного шаблону. Шукаю стрижку, яка пасує саме тобі й добре виглядає не лише на виході із салону, а й щодня.',
+      ru: 'Длинные, средние или короткие? Люблю любые, ведь каждая длина — это другая игра с формой. На длинных волосах слежу за движением и лёгкостью, на средних — за формой, которую легко уложить, а на коротких — за чистыми переходами и точностью. У меня нет одного шаблона. Ищу стрижку, которая подходит именно тебе и хорошо смотрится не только при выходе из салона, но и каждый день.',
+    },
+    photo: '/img/masters/niebuszewo/eugeniusz.webp',
+    location: 'Niebuszewo',
+    booksyUrl: 'https://booksy.com/pl-pl/220732_grizzly-barber-shop-niebuszewo_barber-shop_18078_szczecin/staffer/886663',
+  },
+  {
+    name: 'Alina',
+    role: 'Junior Barber',
+    bio: {
+      pl: 'Barbering to dla mnie sposób na wyrażenie stylu i osobowości. Lubię tworzyć fryzury z charakterem i pomagać klientom podkreślać ich indywidualny styl. Każde strzyżenie to dla mnie nowa okazja, by stworzyć coś wyjątkowego.',
+      en: 'For me, barbering is a way to express style and personality. I love creating haircuts with character and helping clients highlight their individual style. Every haircut is a new chance for me to create something unique.',
+      uk: 'Барберинг для мене — спосіб виразити стиль і особистість. Люблю створювати зачіски з характером і допомагати клієнтам підкреслювати їхній індивідуальний стиль. Кожна стрижка для мене — нова нагода створити щось особливе.',
+      ru: 'Барберинг для меня — способ выразить стиль и личность. Люблю создавать стрижки с характером и помогать клиентам подчёркивать их индивидуальный стиль. Каждая стрижка для меня — новая возможность создать что-то особенное.',
+    },
+    photo: '/img/masters/niebuszewo/alina.webp',
+    location: 'Niebuszewo',
+    booksyUrl: 'https://booksy.com/pl-pl/220732_grizzly-barber-shop-niebuszewo_barber-shop_18078_szczecin/staffer/858114',
   },
 ]

@@ -15,6 +15,10 @@ export interface Location {
   title: string
   name: string
   address: string
+  postalCode: string
+  lat: number
+  lng: number
+  googleMapsCid: string
   phone: string
   googlePhone: string
   days: WorkDays
@@ -30,6 +34,10 @@ export const LOCATIONS: Location[] = [
     title: 'Mickiewicza',
     name: 'Grizzly · Mickiewicza',
     address: 'Adama Mickiewicza 36a',
+    postalCode: '70-386',
+    lat: 53.4373515,
+    lng: 14.5299569,
+    googleMapsCid: '8451142567042546630',
     phone: '+48 536 338 445',
     googlePhone: '+48535109480',
     days: 'everyday',
@@ -43,6 +51,10 @@ export const LOCATIONS: Location[] = [
     title: 'Piastów',
     name: 'Grizzly · Piastów',
     address: 'al. Piastów 10',
+    postalCode: '70-333',
+    lat: 53.4299789,
+    lng: 14.537709,
+    googleMapsCid: '1460207796653506372',
     phone: '+48 530 463 556',
     googlePhone: '+48535109480',
     days: 'everyday',
@@ -56,6 +68,10 @@ export const LOCATIONS: Location[] = [
     title: 'Niebuszewo',
     name: 'Grizzly · Warcisława',
     address: 'Księcia Warcisława I 27B',
+    postalCode: '71-667',
+    lat: 53.453841,
+    lng: 14.549889,
+    googleMapsCid: '12228822128805441366',
     phone: '+48 530 892 003',
     googlePhone: '+48535109481',
     days: 'everyday',

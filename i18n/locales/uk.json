@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title":       "Grizzly Barber Shop \\| Один із найбільших барбершопів у Щецині",
-    "description": "Grizzly Barber Shop — одна з найбільших мереж барбершопів у Щецині. Чоловічі стрижки, борода, Skin Fade, класичні зачіски та онлайн-запис."
+    "title":       "Барбершоп у Щецині — 3 салони \\| Grizzly Barber Shop",
+    "description": "Чоловічий перукар у Щецині ★ 5,0 · 2700+ відгуків. Fade, french crop, buzz cut. Від 80 zł. 3 салони: центр (al. Piastów), Mickiewicza, Niebuszewo."
   },
   "nav": {
     "about":    "Про нас",
@@ -73,6 +73,7 @@
     "card": "GRIZZLY",
     "title": "Кожна 10-та стрижка",
     "title_accent": "безкоштовно",
+    "title_condition": "при оплаті готівкою",
     "subtitle": "Карта Grizzly у твоєму телефоні — в Apple Wallet або Google Wallet. Без застосунку та паперових карток. Діє в усіх трьох барбершопах.",
     "steps": {
       "1": "Додай карту в телефон — перший штамп у подарунок",
@@ -124,6 +125,7 @@
     "close": "Закрити",
     "follow_work": "Дивитись роботи",
     "roles": {
+      "top": "ТОП-барбер",
       "senior": "Старший барбер",
       "barber": "Барбер",
       "junior": "Молодший барбер",
