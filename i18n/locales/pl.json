@@ -147,7 +147,27 @@
     "claim":     "Zarezerwuj swoje miejsce",
     "languages": "JĘZYKI",
     "privacy":   "Polityka prywatności",
-    "terms":     "Regulamin",
+    "terms":     "Regulamin karty",
     "cookies":   "Cookies"
+  },
+  "cookie": {
+    "title": "Szanujemy Twoją prywatność",
+    "text": "Używamy niezbędnych plików cookies, aby strona działała poprawnie. Za Twoją zgodą użyjemy też cookies statystycznych (Google Analytics), żeby sprawdzić, jak korzystasz ze strony, i ją ulepszać. Zgodę możesz w każdej chwili zmienić w stopce strony.",
+    "short": "Używamy cookies niezbędnych, a za Twoją zgodą także statystycznych (Google Analytics).",
+    "policy": "Polityka cookies",
+    "accept": "Akceptuję",
+    "necessary_only": "Tylko niezbędne",
+    "settings": "Ustawienia",
+    "necessary_title": "Niezbędne",
+    "necessary_text": "Potrzebne do działania strony, np. zapamiętania języka i Twojej decyzji. Zawsze włączone.",
+    "stats_title": "Statystyczne",
+    "stats_text": "Google Analytics: anonimowe statystyki odwiedzin, które pomagają nam ulepszać stronę.",
+    "save": "Zapisz wybór",
+    "back": "Wstecz",
+    "footer": "Ustawienia cookies"
+  },
+  "legal": {
+    "home": "← Strona główna",
+    "updated": "Ostatnia aktualizacja"
   }
 }
