@@ -147,7 +147,27 @@
     "claim":     "Claim your chair",
     "languages": "LANGUAGES",
     "privacy":   "Privacy Policy",
-    "terms":     "Terms & Conditions",
+    "terms":     "Loyalty card terms",
     "cookies":   "Cookies"
+  },
+  "cookie": {
+    "title": "We respect your privacy",
+    "text": "We use necessary cookies to make the website work. With your consent we also use statistics cookies (Google Analytics) to see how you use the website and improve it. You can change your consent at any time in the footer.",
+    "short": "We use necessary cookies and, with your consent, statistics cookies (Google Analytics).",
+    "policy": "Cookie Policy",
+    "accept": "Accept",
+    "necessary_only": "Necessary only",
+    "settings": "Settings",
+    "necessary_title": "Necessary",
+    "necessary_text": "Needed for the website to work, e.g. to remember your language and your choice. Always on.",
+    "stats_title": "Statistics",
+    "stats_text": "Google Analytics: anonymous visit statistics that help us improve the website.",
+    "save": "Save choices",
+    "back": "Back",
+    "footer": "Cookie settings"
+  },
+  "legal": {
+    "home": "← Home",
+    "updated": "Last updated"
   }
 }

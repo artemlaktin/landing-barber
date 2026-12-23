@@ -3,6 +3,8 @@ import LogoContainer from "@components/ui/LogoContainer.vue"
 import {BOOKSY_LINKS, INSTAGRAM, FACEBOOK, THREADS} from "@helpers/contacts"
 
 const {t, locale} = useI18n()
+const localePath = useLocalePath()
+const cookieOpen = useState('cookie-banner-open', () => false)
 const switchLocalePath = useSwitchLocalePath()
 
 const year = new Date().getFullYear()
@@ -130,15 +132,25 @@ const langs = [
     <div class="footer__bottom">
       <span class="footer__copy">© {{ year }} Grizzly Barbershop. {{ t('footer.rights') }}</span>
       <div class="footer__legal">
-        <a href="#">{{ t('footer.privacy') }}</a>
-        <a href="#">{{ t('footer.terms') }}</a>
-        <a href="#">{{ t('footer.cookies') }}</a>
+        <NuxtLink :to="localePath('/polityka-prywatnosci')">{{ t('footer.privacy') }}</NuxtLink>
+        <NuxtLink :to="localePath('/regulamin-karty')">{{ t('footer.terms') }}</NuxtLink>
+        <NuxtLink :to="localePath('/polityka-cookies')">{{ t('footer.cookies') }}</NuxtLink>
+        <button type="button" class="footer__cookie-btn" @click="cookieOpen = true">{{ t('cookie.footer') }}</button>
       </div>
     </div>
   </footer>
 </template>
 
 <style lang="scss" scoped>
+.footer__cookie-btn {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  opacity: .8;
+}
 .footer {
   background: #0C2319;
   color: #fff;

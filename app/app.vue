@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import CookieBanner from "@components/CookieBanner.vue"
 const i18nHead = useLocaleHead()
 
 useHead({
@@ -12,5 +13,6 @@ useHead({
   <div>
     <NuxtRouteAnnouncer />
     <NuxtPage />
+    <CookieBanner />
   </div>
 </template>

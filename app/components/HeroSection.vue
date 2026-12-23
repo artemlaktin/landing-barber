@@ -11,6 +11,7 @@ const locations = LOCATIONS.map(l => ({
   name: l.address,
   workTime: `${l.open} – ${l.close}`,
   phoneNumber: l.phone,
+  phoneHref: `tel:${l.phone.replace(/\s/g, '')}`,
 }))
 </script>
 <template>
@@ -40,7 +41,7 @@ const locations = LOCATIONS.map(l => ({
       </svg>
     </div>
     <div class="hero__location-info">
-      <div v-for="{name, workTime, phoneNumber} in locations" class="hero__location-item">
+      <div v-for="{name, workTime, phoneNumber, phoneHref} in locations" class="hero__location-item">
         <p class="hero__locations-text">
           <svg>
             <use xlink:href="#barber"></use>
@@ -53,12 +54,12 @@ const locations = LOCATIONS.map(l => ({
           </svg>
           {{ workTime }}
         </p>
-        <p class="hero__locations-text">
+        <a class="hero__locations-text hero__locations-phone" :href="phoneHref">
           <svg>
             <use xlink:href="#phone"></use>
           </svg>
           {{ phoneNumber }}
-        </p>
+        </a>
       </div>
     </div>
     <LocationModal :show="showLocationModal" @close="showLocationModal = false"/>
@@ -96,6 +97,14 @@ const locations = LOCATIONS.map(l => ({
     @media (min-width: 1280px) {
       display: flex;
     }
+  }
+
+  &__locations-phone {
+    color: inherit;
+    text-decoration: none;
+    transition: color .2s;
+
+    &:hover, &:focus-visible { color: #C5A367; }
   }
 
   &__location-item {
