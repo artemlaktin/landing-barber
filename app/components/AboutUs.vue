@@ -16,7 +16,6 @@ const cards = computed(() =>
 
 <template>
   <section id="about" class="about-us">
-    <h3>WORKS</h3>
     <img class="about-us__image" src="/img/brand/about-us.jpg" :alt="t('about.img_alt')" loading="lazy"/>
     <div class="about-us__content">
       <SectionHeading :label="t('about.label')" :title="t('about.title')" class="about-us__heading"/>
