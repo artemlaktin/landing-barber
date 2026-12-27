@@ -17,7 +17,6 @@ const locations = LOCATIONS.map(l => ({
 <template>
   <div class="hero">
     <h1 class="hero__visually-hidden">{{ t('seo.title') }}</h1>
-    <p>BUILD WORKS</p>
     <div class="hero__logo">
       <LogoContainer/>
     </div>
