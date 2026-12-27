@@ -17,6 +17,7 @@ const locations = LOCATIONS.map(l => ({
 <template>
   <div class="hero">
     <h1 class="hero__visually-hidden">{{ t('seo.title') }}</h1>
+    <p>BUILD WORKS</p>
     <div class="hero__logo">
       <LogoContainer/>
     </div>
@@ -104,7 +105,9 @@ const locations = LOCATIONS.map(l => ({
     text-decoration: none;
     transition: color .2s;
 
-    &:hover, &:focus-visible { color: #C5A367; }
+    &:hover, &:focus-visible {
+      color: #C5A367;
+    }
   }
 
   &__location-item {
