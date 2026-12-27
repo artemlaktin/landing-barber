@@ -1,0 +1,23 @@
+name: Grizzly PR validation
+on:
+  pull_request:
+    branches: [main]
+permissions: {}
+concurrency:
+  group: grizzly-validation-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    if: github.repository == 'artemlaktin/landing-barber' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: [self-hosted, linux, x64, grizzly-vps]
+    timeout-minutes: 5
+    steps:
+      - name: Check translation keys and dependency declarations
+        env:
+          SHA: ${{ github.event.pull_request.head.sha }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          [[ "$SHA" =~ ^[0-9a-f]{40}$ && "$PR" =~ ^[1-9][0-9]*$ ]]
+          cd "$RUNNER_TEMP"
+          bash /usr/local/lib/grizzly/check.sh "$SHA" "$PR"
