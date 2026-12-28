@@ -54,7 +54,7 @@ export const masters: Master[] = [
   },
   {
     name: 'Julia Blond',
-    role: 'Senior Barber',
+    role: 'Barber',
     bio: {
       pl: 'W branży beauty od ponad 9 lat, z czego 4 lata pracuję jako barber, a od 3 lat jestem częścią zespołu Grizzly. Specjalizuję się w nowoczesnych fryzurach, fade i pracy z długimi włosami, a także wykonuję koloryzację i rozjaśnianie. Cenię precyzję, wyczucie stylu i indywidualne podejście do każdego klienta. Moim celem jest podkreślenie charakteru i stworzenie wizerunku, w którym człowiek poczuje się pewnie.',
       en: "Over 9 years in the beauty industry, 4 of them as a barber, and I've been part of the Grizzly team for 3 years now. I specialise in modern cuts, fades and working with long hair, and I also do colouring and lightening. I value precision, a sense of style and an individual approach to every client. My goal is to bring out your character and create a look you'll feel confident in.",
