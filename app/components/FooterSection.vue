@@ -227,6 +227,13 @@ const langs = [
       width: 100%;
       height: auto;
     }
+
+    // Same engraving look as the hero logo
+    :deep(.lg-ink) { fill: #111111; stroke: #111111; fill-opacity: 1; stroke-opacity: 1; }
+    :deep(.lg-paper) { fill: #F4EFE6; }
+    :deep(.lg-circle) { fill: #F4EFE6; stroke: #F4EFE6; fill-opacity: 1; stroke-opacity: 1; }
+    :deep(.lg-text-s) { stroke: #111111; stroke-width: 3px; stroke-opacity: 1; stroke-linejoin: round; }
+    :deep(.lg-text-f) { fill: #F4EFE6; fill-opacity: 1; }
   }
 
   &__row {
