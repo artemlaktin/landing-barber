@@ -67,7 +67,7 @@ export const masters: Master[] = [
   },
   {
     name: 'Danil',
-    role: 'Barber',
+    role: 'Senior Barber',
     bio: {
       pl: 'Pomagam dobrać fryzurę z uwzględnieniem struktury włosów, kształtu twarzy i stylu życia, a także podpowiem, jak łatwo układać włosy w domu. Stale się rozwijam, szybko doskonalę swoje umiejętności i z dużym zaangażowaniem podchodzę do każdego klienta. Cenię dobry efekt, komfortową atmosferę i otwartą komunikację, bo właśnie z takich detali składa się świetna obsługa.',
       en: "I help choose a haircut that suits your hair type, face shape and lifestyle, and I'll show you how to style your hair easily at home. I'm always growing, quickly improving my skills, and I bring real enthusiasm to every client. I value quality results, a comfortable atmosphere and open communication, because great service is built from exactly these details.",
@@ -145,7 +145,7 @@ export const masters: Master[] = [
   },
   {
     name: 'Olka',
-    role: 'Junior Barber',
+    role: 'Barber',
     bio: {
       pl: 'Barber, który nieustannie się rozwija i doskonali swoje umiejętności. W pracy cenię uważność, indywidualne podejście i możliwość podkreślenia stylu każdego klienta. Lubię poznawać nowe techniki i przywiązuję dużą wagę do szczegółów, aby każda fryzura spełniała oczekiwania. Ważne jest dla mnie, aby każdy gość czuł się komfortowo i chętnie wracał.',
       en: "A barber who is always growing and refining their skills. In my work I value attentiveness, an individual approach and the chance to highlight each client's style. I love learning new techniques and pay close attention to detail so that every haircut lives up to expectations. It matters to me that every guest feels comfortable and is glad to come back.",
