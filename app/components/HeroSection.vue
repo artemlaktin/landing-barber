@@ -211,11 +211,27 @@ const locations = LOCATIONS.map(l => ({
     position: relative;
     z-index: 3;
 
+    // Soft dark spot behind the logo so it stands out from the video
+    &::before {
+      content: '';
+      position: absolute;
+      inset: -12%;
+      border-radius: 50%;
+      background: radial-gradient(circle, #020D09F2 0%, #020D09CC 45%, transparent 70%);
+      z-index: -1;
+    }
+
     :deep(svg) {
       width: clamp(375px, 210px + 34.375vw, 650px);
       height: clamp(375px, 210px + 34.375vw, 650px);
     }
 
+    // Engraving look: dark drawing, cream bear/axes, cream text with a dark outline
+    :deep(.lg-ink) { fill: #111111; stroke: #111111; fill-opacity: 1; stroke-opacity: 1; }
+    :deep(.lg-paper) { fill: #F4EFE6; }
+    :deep(.lg-circle) { fill: #F4EFE6; stroke: #F4EFE6; fill-opacity: 1; stroke-opacity: 1; }
+    :deep(.lg-text-s) { stroke: #111111; stroke-width: 3px; stroke-opacity: 1; stroke-linejoin: round; }
+    :deep(.lg-text-f) { fill: #F4EFE6; fill-opacity: 1; }
   }
 
   &__video {
