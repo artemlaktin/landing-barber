@@ -67,9 +67,10 @@ const locations = LOCATIONS.map(l => ({
 
 <style lang="scss" scoped>
 .hero {
-  min-height: 100dvh;
+  min-height: 100vh;
+  min-height: 100svh;
   @media (min-width: 1280px) {
-    min-height: max(100dvh, 800px);
+    min-height: max(100svh, 800px);
   }
   display: flex;
   flex-direction: column;
@@ -241,13 +242,14 @@ const locations = LOCATIONS.map(l => ({
   &__overlay {
     position: absolute;
     width: 100%;
-    min-height: 100dvh;
+    min-height: 100vh;
+    min-height: 100svh;
     top: 0;
     left: 0;
     background: #020D09E0;
     z-index: 2;
     @media (min-width: 1280px) {
-      min-height: max(100dvh, 800px);
+      min-height: max(100svh, 800px);
     }
   }
 }
