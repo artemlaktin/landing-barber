@@ -1,18 +1,46 @@
 <script setup lang="ts">
-// Recruitment page (hidden for now) — "Masz talent? Zgłoś się do Grizzly."
+// Recruitment page — "Masz talent? Zgłoś się do Grizzly."
 import FooterSection from "@components/FooterSection.vue"
+import {LOCATIONS} from "@helpers/contacts"
 import {APPLY_ENDPOINT, CONTACT_CHANNELS, RECRUITMENT_PHOTOS, TURNSTILE_SITE_KEY, type ContactChannel} from "@helpers/recruitment"
 
 const {t} = useI18n()
 const localePath = useLocalePath()
 
-definePageMeta({sitemap: false}) // hidden for now; remove together with noindex at launch
-
 useSeoMeta({
   title: () => t('praca.seo_title'),
   description: () => t('praca.seo_description'),
-  robots: 'noindex, nofollow', // hidden for now
 })
+
+// Vacancy for Google (JobPosting). Text = praca.job_description, also shown above the form.
+const JOB_POSTED = '2026-12-31'
+const JOB_VALID_THROUGH = '2027-06-30' // extend when the recruitment goes on
+const jobPosting = computed(() => ({
+  '@context': 'https://schema.org',
+  '@type': 'JobPosting',
+  title: t('praca.job_title'),
+  description: `<p>${t('praca.job_description')}</p>`,
+  datePosted: JOB_POSTED,
+  validThrough: `${JOB_VALID_THROUGH}T23:59`,
+  hiringOrganization: {
+    '@type': 'Organization',
+    name: 'Grizzly Barber Shop',
+    sameAs: 'https://grizzlybarber.pl',
+    logo: 'https://grizzlybarber.pl/img/brand/grizzlybarber-og.jpg',
+  },
+  jobLocation: LOCATIONS.map(l => ({
+    '@type': 'Place',
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: l.address,
+      addressLocality: 'Szczecin',
+      postalCode: l.postalCode,
+      addressCountry: 'PL',
+    },
+  })),
+  directApply: true,
+}))
+useHead({script: [{type: 'application/ld+json', innerHTML: () => JSON.stringify(jobPosting.value)}]})
 
 const form = reactive({
   name: '',
@@ -154,6 +182,7 @@ async function submit() {
 
       <form v-else class="praca__form" novalidate @submit.prevent="submit">
         <h2 class="praca__h2 title">{{ t('praca.form_title') }}</h2>
+        <p class="praca__lead">{{ t('praca.job_description') }}</p>
 
         <label class="praca__field">
           <span>{{ t('praca.name') }} *</span>
@@ -250,6 +279,13 @@ async function submit() {
     margin: 0 auto;
     padding: 40px 16px 56px;
     @media (min-width: 1280px) { padding: 80px 80px 96px; }
+  }
+
+  &__lead {
+    margin: -8px 0 8px;
+    color: #ffffffB3;
+    font-size: 15px;
+    line-height: 1.55;
   }
 
   &__label {

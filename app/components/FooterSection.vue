@@ -107,6 +107,18 @@ const langs = [
 
         <div class="footer__row footer__row--right">
           <svg class="footer__icon">
+            <use href="#team"/>
+          </svg>
+          <div class="footer__row-body">
+            <span class="footer__row-label">{{ t('footer.work_label') }}</span>
+            <div class="footer__row-links">
+              <NuxtLink :to="localePath('/praca')">{{ t('footer.work_link') }} →</NuxtLink>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__row footer__row--right">
+          <svg class="footer__icon">
             <use href="#lang"/>
           </svg>
           <div class="footer__row-body">
