@@ -98,8 +98,6 @@ useHead({
 
 <template>
   <main class="main">
-    <Header/>
-    <HeaderDesktop/>
     <HeroSection/>
     <AboutUs/>
     <ServicesSection/>

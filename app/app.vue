@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import CookieBanner from "@components/CookieBanner.vue"
+import Header from "@components/Header.vue"
+import HeaderDesktop from "@components/HeaderDesktop.vue"
 const i18nHead = useLocaleHead()
 
 useHead({
@@ -12,6 +14,9 @@ useHead({
 <template>
   <div>
     <NuxtRouteAnnouncer />
+    <!-- One shared header for every page -->
+    <Header />
+    <HeaderDesktop />
     <NuxtPage />
     <CookieBanner />
   </div>

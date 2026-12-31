@@ -169,5 +169,31 @@
   "legal": {
     "home": "← Strona główna",
     "updated": "Ostatnia aktualizacja"
+  },
+  "praca": {
+    "seo_title": "Praca barber Szczecin — Grizzly Barber Shop",
+    "seo_description": "Szukamy barberów w Szczecinie. Masz talent? Zgłoś się do Grizzly Barber Shop — wypełnij krótki formularz, odezwiemy się.",
+    "label": "Praca · Barber · Szczecin",
+    "title_1": "Masz talent?",
+    "title_2": "Zgłoś się do Grizzly.",
+    "apply": "Aplikuj",
+    "form_title": "Zgłoszenie",
+    "name": "Imię",
+    "phone": "Telefon",
+    "country": "Kraj",
+    "country_other": "Inny kraj…",
+    "contact": "Jak się z Tobą skontaktować?",
+    "contact_placeholder": "Nazwa użytkownika",
+    "about": "Napisz coś o sobie (opcjonalnie)",
+    "about_placeholder": "np. Instagram z pracami, który salon Ci pasuje, od kiedy możesz zacząć, jakie języki znasz",
+    "consent": "Zgadzam się na przetwarzanie moich danych w celu rekrutacji.",
+    "privacy": "Polityka prywatności",
+    "submit": "Wyślij zgłoszenie",
+    "sending": "Wysyłanie…",
+    "required": "Uzupełnij pola oznaczone * i zaznacz zgodę.",
+    "error": "Coś poszło nie tak. Spróbuj ponownie za chwilę.",
+    "done_title": "Dziękujemy!",
+    "done_text": "Twoje zgłoszenie do nas dotarło. Odezwiemy się wkrótce.",
+    "captcha": "Poczekaj chwilę na potwierdzenie, że nie jesteś botem."
   }
 }

@@ -4,6 +4,7 @@ import LogoText from "@components/ui/LogoText.vue";
 
 const {t, locale} = useI18n()
 const switchLocalePath = useSwitchLocalePath()
+const localePath = useLocalePath()
 
 const langs = [
   {code: 'pl' as const, label: 'PL'},
@@ -36,11 +37,11 @@ const langs = [
         <div class="header__nav-item" @click="scrollToElement('about')">{{ t('nav.about') }}</div>
         <div class="header__nav-item" @click="scrollToElement('services')">{{ t('nav.services') }}</div>
         <div class="header__nav-item" @click="scrollToElement('masters')">{{ t('nav.masters') }}</div>
-        <div class="header__nav-item header__nav-logo">
+        <NuxtLink :to="localePath('/')" class="header__nav-item header__nav-logo" aria-label="Grizzly Barber Shop">
           <span>
             GRIZZLY
           </span>
-        </div>
+        </NuxtLink>
         <div class="header__nav-item" @click="scrollToElement('reviews')">{{ t('nav.reviews') }}</div>
         <div class="header__nav-item" @click="scrollToElement('gallery')">{{ t('nav.gallery') }}</div>
         <div class="header__nav-item" @click="scrollToElement('contacts')">{{ t('nav.contacts') }}</div>
@@ -82,6 +83,8 @@ const langs = [
   }
 
   &__nav-logo {
+    color: inherit;
+    text-decoration: none;
     width: 184px;
     margin: 0 64px;
     font-family: 'Furius', sans-serif;
