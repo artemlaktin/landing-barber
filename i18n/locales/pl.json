@@ -10,7 +10,8 @@
     "reviews":  "Opinie",
     "gallery":  "Galeria",
     "contacts": "Kontakt",
-    "menu":     "Menu"
+    "menu":     "Menu",
+    "praca":    "Praca w Grizzly"
   },
   "header": {
     "booking": "Rezerwacja online"
@@ -148,7 +149,9 @@
     "languages": "JĘZYKI",
     "privacy":   "Polityka prywatności",
     "terms":     "Regulamin karty",
-    "cookies":   "Cookies"
+    "cookies":   "Cookies",
+    "work_label": "PRACA",
+    "work_link":  "Dołącz do zespołu Grizzly"
   },
   "cookie": {
     "title": "Szanujemy Twoją prywatność",
@@ -194,6 +197,8 @@
     "error": "Coś poszło nie tak. Spróbuj ponownie za chwilę.",
     "done_title": "Dziękujemy!",
     "done_text": "Twoje zgłoszenie do nas dotarło. Odezwiemy się wkrótce.",
-    "captcha": "Poczekaj chwilę na potwierdzenie, że nie jesteś botem."
+    "captcha": "Poczekaj chwilę na potwierdzenie, że nie jesteś botem.",
+    "job_title": "Barber",
+    "job_description": "Grizzly Barber Shop w Szczecinie szuka barberów do swoich salonów: al. Piastów 10, ul. Adama Mickiewicza 36a i ul. Księcia Warcisława I 27B. Masz talent? Zostaw zgłoszenie przez formularz na stronie, a odezwiemy się, żeby porozmawiać o szczegółach."
   }
 }

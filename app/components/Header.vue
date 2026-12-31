@@ -67,6 +67,8 @@ function selectLang(code: typeof langs[number]['code']) {
         >
           {{ t(item.label) }}
         </button>
+        <span class="mobile-menu__sep"/>
+        <NuxtLink :to="localePath('/praca')" class="mobile-menu__praca" @click="isMenuOpen = false">{{ t('nav.praca') }} →</NuxtLink>
       </nav>
       <div class="mobile-menu__langs">
         <a
@@ -137,6 +139,10 @@ function selectLang(code: typeof langs[number]['code']) {
     align-items: center;
     gap: 24px;
   }
+
+  &__sep { width: 48px; height: 1px; background: #C5A36766; }
+
+  &__praca { color: #C5A367; font-size: 18px; text-decoration: none; }
 
   &__nav-item {
     background: transparent;

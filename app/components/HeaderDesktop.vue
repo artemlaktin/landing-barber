@@ -18,6 +18,7 @@ const langs = [
   <header class="header">
     <div class="header__container-top">
       <div class="header__top-line">
+        <NuxtLink :to="localePath('/praca')" class="header__praca">{{ t('nav.praca') }} →</NuxtLink>
         <div class="header__lang-action">
           <a
               v-for="lang in langs"
@@ -167,7 +168,14 @@ const langs = [
     display: flex;
     align-items: center;
     height: 48px;
-    justify-content: flex-end;
+    justify-content: space-between;
+  }
+
+  &__praca {
+    color: #C5A367;
+    font-size: 14px;
+    text-decoration: none;
+    &:hover { color: #FFFCF4; }
   }
 }
 </style>
