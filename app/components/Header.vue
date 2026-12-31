@@ -3,6 +3,7 @@ import {scrollToElement} from "@helpers/scroll";
 
 const {t, locale} = useI18n()
 const switchLocalePath = useSwitchLocalePath()
+const localePath = useLocalePath()
 
 const isMenuOpen = ref(false)
 
@@ -35,9 +36,9 @@ function selectLang(code: typeof langs[number]['code']) {
 
 <template>
   <header class="main-header">
-    <div class="main-header__logo">
+    <NuxtLink :to="localePath('/')" class="main-header__logo" aria-label="Grizzly Barber Shop">
       <span>GRIZZLY</span>
-    </div>
+    </NuxtLink>
     <button
         type="button"
         class="main-header__hamburger"
@@ -93,6 +94,7 @@ function selectLang(code: typeof langs[number]['code']) {
 
   &__logo {
     color: #FEE7C6C8;
+    text-decoration: none;
     font-family: 'Furius', sans-serif;
     font-size: 45px;
     line-height: 1;

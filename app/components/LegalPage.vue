@@ -23,12 +23,6 @@ useSeoMeta({
 
 <template>
   <div class="legal">
-    <header class="legal__bar">
-      <NuxtLink :to="localePath('/')" class="legal__back">{{ t('legal.home') }}</NuxtLink>
-      <NuxtLink :to="localePath('/')" class="legal__logo">GRIZZLY</NuxtLink>
-      <span/>
-    </header>
-
     <main class="legal__main">
       <p class="legal__label">— Grizzly Barber Shop · Szczecin</p>
       <h1 class="legal__title title">{{ data.title }}</h1>
@@ -51,29 +45,8 @@ useSeoMeta({
   color: #0E1512;
   min-height: 100vh;
 
-  &__bar {
-    position: sticky;
-    top: 0;
-    z-index: 20;
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    align-items: center;
-    padding: 16px;
-    background: #0C2319;
-    color: #fff;
 
-    @media (min-width: 1280px) { padding: 18px 80px; }
 
-    a { color: inherit; text-decoration: none; }
-  }
-
-  &__back { font-size: 13px; color: #ffffffB2 !important; }
-
-  &__logo {
-    font-family: 'Furius', 'Spectral', serif;
-    font-size: 26px;
-    letter-spacing: .08em;
-  }
 
   &__main {
     max-width: 820px;
